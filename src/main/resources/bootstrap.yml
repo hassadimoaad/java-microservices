@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    config:
+      uri: http://localhost:8888
+  profiles:
+    active: DEV2
+
+management:
+  server:
+    base-path: /actuator
+  endpoints:
+    web:
+      exposure:
+        include: health, refresh, logger
+  endpoint:
+    health:
+      show-details : ALWAYS
