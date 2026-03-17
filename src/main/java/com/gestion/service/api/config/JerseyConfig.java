@@ -15,7 +15,6 @@ import io.swagger.v3.oas.models.servers.Server;
 import org.glassfish.jersey.server.ResourceConfig;
 import org.springframework.context.annotation.Configuration;
 
-import jakarta.ws.rs.ApplicationPath;
 import jakarta.ws.rs.ext.ContextResolver;
 import jakarta.ws.rs.ext.Provider;
 import java.text.SimpleDateFormat;
@@ -24,7 +23,6 @@ import java.util.Set;
 import java.util.TimeZone;
 
 @Configuration
-@ApplicationPath("/service/")
 public class JerseyConfig extends ResourceConfig {
 
     public JerseyConfig(ObjectMapper objectMapper) {
